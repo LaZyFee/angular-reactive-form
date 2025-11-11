@@ -17,16 +17,14 @@
                             <div class="field padding-bottom--24">
                                 <label for="email">UserName</label>
                                 <input formControlName="userName" type="text" name="username">
-
-
+                               
+                                
                             </div>
-                            <div *ngIf="regForm.get('userName')?.touched &&   regForm.get('userName')?.errors "
-                                class="error-message">
+                            <div *ngIf="regForm.get('userName')?.touched &&   regForm.get('userName')?.errors " class="error-message">
                                 <span *ngIf="regForm.get('userName')?.errors?.['required']"> User name required </span>
-                                <span *ngIf="regForm.get('userName')?.errors?.['minlength']"> User name required min
-                                    length 4 chanracter </span>
-                                <span *ngIf="regForm.get('userName')?.errors?.['maxlength']"> User name required max
-                                    length 8 chanracter </span>
+                                <span *ngIf="regForm.get('userName')?.errors?.['minlength']"> User name required min length 4 chanracter  </span>
+                                <span *ngIf="regForm.get('userName')?.errors?.['maxlength']"> User name required max length 8 chanracter  </span>
+                        
                             </div>
                             <div class="field padding-bottom--24">
                                 <label for="email">Email</label>
@@ -37,13 +35,16 @@
                                     <label for="password">Password</label>
 
                                 </div>
-                                <input formControlName="password" type="password" name="password">
+                                <input  formControlName="password" type="password" name="password">
                             </div>
 
                             <div class="field padding-bottom--24">
                                 <button (click)="signUp()" type="submit" class="submit" name="submit">Submit </button>
                             </div>
+
                         </form>
+
+
                     </div>
                 </div>
 
