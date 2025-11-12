@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { FormBuilder, FormControl, FormGroup, Validators } from '@angular/forms';
-
+import { CustomValidator } from '../custom-validators';
 
 
 @Component({
@@ -20,7 +20,8 @@ constructor( private fb:FormBuilder){
     userName:['',Validators.compose([
       Validators.required,
       Validators.minLength(4),
-      Validators.maxLength(8)
+      Validators.maxLength(8),
+      CustomValidator.noWhiteSpace
     ])],
 
     email:[''],
